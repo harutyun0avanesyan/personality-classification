@@ -1,6 +1,7 @@
 # datasets
 train.csv
 test.csv
+submission.csv
 
 # jupyter
 .ipynb_checkpoints/
